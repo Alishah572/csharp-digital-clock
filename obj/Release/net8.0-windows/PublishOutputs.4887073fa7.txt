@@ -1,0 +1,5 @@
+C:\Users\pc\Desktop\Digital Clock C# Application\Digital Clock.exe
+C:\Users\pc\Desktop\Digital Clock C# Application\Digital Clock.dll
+C:\Users\pc\Desktop\Digital Clock C# Application\Digital Clock.deps.json
+C:\Users\pc\Desktop\Digital Clock C# Application\Digital Clock.runtimeconfig.json
+C:\Users\pc\Desktop\Digital Clock C# Application\Digital Clock.pdb
